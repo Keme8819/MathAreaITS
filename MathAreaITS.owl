@@ -1,0 +1,337 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/Kelvin/ontologies/2025/MathAreaITS/1.0"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/Kelvin/ontologies/2025/MathAreaITS/1.0">
+    <Prefix name="" IRI="http://www.semanticweb.org/steve/ontologies/2025/11/untitled-ontology-2/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Declaration>
+        <Class IRI="#Circle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Formula"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LearningStep"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Parameter"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Rectangle"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Shape"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Square"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Trapezoid"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Triangle"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFormula"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasStep"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#requiresParameter"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#explanation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#formulaExpression"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#parameterName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#parameterUnit"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Base"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Base1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Base2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#CircleAreaFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Height"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Length"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Radius"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RectangleAreaFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Side"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SquareAreaFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TrapezoidAreaFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TriangleAreaFormula"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Width"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#Circle"/>
+        <Class IRI="#Shape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Rectangle"/>
+        <Class IRI="#Shape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Square"/>
+        <Class IRI="#Shape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Trapezoid"/>
+        <Class IRI="#Shape"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Triangle"/>
+        <Class IRI="#Shape"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#Circle"/>
+        <Class IRI="#Rectangle"/>
+        <Class IRI="#Square"/>
+        <Class IRI="#Trapezoid"/>
+        <Class IRI="#Triangle"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Formula"/>
+        <Class IRI="#LearningStep"/>
+        <Class IRI="#Parameter"/>
+        <Class IRI="#Shape"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#Parameter"/>
+        <NamedIndividual IRI="#Base"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Parameter"/>
+        <NamedIndividual IRI="#Base1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Parameter"/>
+        <NamedIndividual IRI="#Base2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Parameter"/>
+        <NamedIndividual IRI="#Height"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Parameter"/>
+        <NamedIndividual IRI="#Length"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Parameter"/>
+        <NamedIndividual IRI="#Radius"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Parameter"/>
+        <NamedIndividual IRI="#Side"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Parameter"/>
+        <NamedIndividual IRI="#Width"/>
+    </ClassAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterName"/>
+        <NamedIndividual IRI="#Base"/>
+        <Literal>base</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Base"/>
+        <Literal>cm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterName"/>
+        <NamedIndividual IRI="#Base1"/>
+        <Literal>base1</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Base1"/>
+        <Literal>cm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Base2"/>
+        <Literal>base2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Base2"/>
+        <Literal>cm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#CircleAreaFormula"/>
+        <Literal>Area = π × radius²</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterName"/>
+        <NamedIndividual IRI="#Height"/>
+        <Literal>height</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Height"/>
+        <Literal>cm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterName"/>
+        <NamedIndividual IRI="#Length"/>
+        <Literal>length</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Length"/>
+        <Literal>cm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterName"/>
+        <NamedIndividual IRI="#Radius"/>
+        <Literal>radius</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Radius"/>
+        <Literal>cm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#RectangleAreaFormula"/>
+        <Literal>Area = length × width</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterName"/>
+        <NamedIndividual IRI="#Side"/>
+        <Literal>side</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Side"/>
+        <Literal>cm</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#SquareAreaFormula"/>
+        <Literal>Area = side × side</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#TrapezoidAreaFormula"/>
+        <Literal>Area = (base1 + base2) × height ÷ 2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#formulaExpression"/>
+        <NamedIndividual IRI="#TriangleAreaFormula"/>
+        <Literal>Area = base × height ÷ 2</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterName"/>
+        <NamedIndividual IRI="#Width"/>
+        <Literal>width</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#parameterUnit"/>
+        <NamedIndividual IRI="#Width"/>
+        <Literal>cm</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#requiresParameter"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasFormula"/>
+        <Class IRI="#Shape"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasStep"/>
+        <Class IRI="#Formula"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#requiresParameter"/>
+        <Class IRI="#Shape"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasFormula"/>
+        <Class IRI="#Formula"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasStep"/>
+        <Class IRI="#LearningStep"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#requiresParameter"/>
+        <Class IRI="#Parameter"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="#explanation"/>
+        <Class IRI="#LearningStep"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#formulaExpression"/>
+        <Class IRI="#Formula"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#parameterName"/>
+        <Class IRI="#Parameter"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#parameterUnit"/>
+        <Class IRI="#Parameter"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#explanation"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#formulaExpression"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#parameterName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#parameterUnit"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
